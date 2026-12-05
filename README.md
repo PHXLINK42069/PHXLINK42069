@@ -1,4 +1,4 @@
-# Travis Sleight
+# Travis S.
 
 Airline pilot by day, and I run [PHXLINK](https://www.phxlink.com) on the side. It's a Starlink, EcoFlow, and solar rental shop in Phoenix / Queen Creek, AZ.
 
